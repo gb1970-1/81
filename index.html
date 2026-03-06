@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guess My Vibe</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+<h1>Guess my vibe</h1>
+<p class="subtitle">people guess. you collect the lore.</p>
+</header>
+
+<section id="core">
+<h2>Set your 3 core traits</h2>
+<div id="traits"></div>
+<button id="saveCore">Save core vibe</button>
+</section>
+
+<section id="challenge">
+<h2>Challenge friends</h2>
+<button id="copyLink">Copy challenge link</button>
+</section>
+
+<section id="revealSection" class="hidden">
+<h2>Incoming read</h2>
+<button id="revealBtn" class="reveal">Reveal</button>
+</section>
+
+<section id="result" class="hidden">
+<h2>People read you as</h2>
+<div id="resultList"></div>
+<button id="shareCardBtn">Preview share card</button>
+</section>
+
+<section id="sharePreview" class="hidden">
+<div class="sharecard" id="sharecard">
+<h3>People read me as…</h3>
+<div id="shareTraits"></div>
+<p class="tag">too composed to be innocent.</p>
+</div>
+<button id="downloadCard">Download PNG</button>
+<button onclick="closePreview()">Close</button>
+</section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
